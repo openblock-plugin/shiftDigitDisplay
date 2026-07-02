@@ -1,8 +1,7 @@
 /* eslint-disable func-style */
 /* eslint-disable max-len */
 /* eslint-disable require-jsdoc */
-export default () => {
-    return `
+export default () => `
 <category name="%{BKY_SHIFTDIGITDISPLAY_CATEGORY}" id="SHIFTDIGITDISPLAY_CATEGORY" colour="#0072E3" secondaryColour="#005AB5">
     <block type="shiftDigitDisplay_init" id="shiftDigitDisplay_init">
         <value name="LEN">
@@ -41,4 +40,3 @@ export default () => {
         </value>
     </block>
 </category>`;
-};

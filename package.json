@@ -1,6 +1,6 @@
 {
   "name": "shift-digit-display",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "author": "ArthurZheng",
   "license": "MIT",
   "repository": {
@@ -27,13 +27,8 @@
       }
     },
     "extensionId": "shiftDigitDisplay",
-    "supportDevice": [
-      "arduinoUno",
-      "arduinoNano",
-      "arduinoLeonardo",
-      "arduinoMega2560",
-      "arduinoEsp8266",
-      "arduinoEsp32"
+    "arch": [
+      "arduino-*"
     ],
     "iconURL": "./assets/shiftDigitDisplay.png",
     "description": {
